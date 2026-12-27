@@ -8,6 +8,8 @@
   <a href="#run-locally">Run locally</a>
   &nbsp; · &nbsp;
   <a href="#under-the-hood">Explore the engine</a>
+  &nbsp; · &nbsp;
+  <a href="#licensing">Licensing</a>
 </p>
 
 Your Town Guard is down to half strength. Boar Riders have reached the river. Your Wand Battery has one shot this turn. Do you protect the guard or aim for the enemy commander?
@@ -79,4 +81,14 @@ The extended evaluation plays 34,800 matches across six rulesets. See [AI implem
 
 ## Share a playtest
 
-Open a GitHub issue with the battlefield, mode, seed and round. Describe the order you gave, what you expected and what happened. For a layout problem, include your browser and screen size. Remove personal information from screenshots and saves before sharing.
+[Report a bug or share feedback](https://github.com/alvintoms2136/regimental-warfare/issues/new). Include the battlefield, mode, seed and round so another player can reproduce the situation. See the [contribution guide](CONTRIBUTING.md) before proposing changes.
+
+## Licensing
+
+Regimental Warfare is **source-available**. You can study the code and build the game locally for personal, noncommercial play, including offline and local two-player matches.
+
+- **Software** — The [PolyForm Strict License 1.0.0](LICENSE) covers the project's original software, including the engine, interface code, scripts and tests. It permits noncommercial use and the other uses it lists. It grants no permission to modify or redistribute the software or create derivative works.
+- **Game content** — The [asset license](ASSETS-LICENSE.md) covers the artwork, characters, maps, story, music, sound effects and branding separately. You can use these assets as part of the game. All other applicable rights are reserved.
+- **Third-party materials** — Dependencies and other third-party works retain their own licenses.
+
+For commercial licensing, asset reuse or collaboration, [request permission](CONTRIBUTING.md#request-permission).
