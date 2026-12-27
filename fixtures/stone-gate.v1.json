@@ -1,0 +1,38 @@
+{
+  "scenarioId": "stone-gate",
+  "scenarioVersion": "1.0.0",
+  "name": "The Stone Gate",
+  "soloSide": "attacker",
+  "grid": {
+    "cols": 11,
+    "rows": 9,
+    "colLabels": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"],
+    "rowLabels": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "shiftedRows": [2, 4, 6, 8]
+  },
+  "rules": { "maxRounds": 7, "towerHex": "J5" },
+  "objective": "Gate Keep",
+  "terrainOverrides": {
+    "B1": "ridge", "E1": "ridge", "F1": "ridge", "I1": "ridge", "J1": "ridge",
+    "D2": "woods", "G2": "woods", "K2": "ridge",
+    "E3": "ridge", "H3": "woods", "I3": "ridge",
+    "B4": "woods", "F4": "ridge", "H4": "ridge", "K4": "ridge",
+    "F5": "ridge", "J5": "tower",
+    "B6": "plain", "E6": "woods", "F6": "ridge", "H6": "ridge", "K6": "ridge",
+    "D7": "woods", "G7": "woods", "H7": "woods",
+    "C8": "woods", "E8": "woods", "I8": "woods",
+    "B9": "ridge", "F9": "ridge", "G9": "ridge", "J9": "ridge"
+  },
+  "units": [
+    { "id": "N1", "name": "Town Guard (North)", "side": "attacker", "role": "infantry", "hex": "C2", "strength": 10, "maxStrength": 10, "isCommander": false },
+    { "id": "C1", "name": "Town Guard (Center)", "side": "attacker", "role": "infantry", "hex": "C5", "strength": 10, "maxStrength": 10, "isCommander": false },
+    { "id": "S1", "name": "Town Guard (South)", "side": "attacker", "role": "infantry", "hex": "C8", "strength": 10, "maxStrength": 10, "isCommander": false },
+    { "id": "FC", "name": "Field Commander", "side": "attacker", "role": "heavy", "hex": "B6", "strength": 10, "maxStrength": 10, "isCommander": true },
+    { "id": "WB", "name": "Wand Battery", "side": "attacker", "role": "battery", "hex": "C4", "strength": 10, "maxStrength": 10, "isCommander": false },
+    { "id": "GN", "name": "Gate Skirmishers (North)", "side": "defender", "role": "infantry", "hex": "H3", "strength": 10, "maxStrength": 10, "isCommander": false },
+    { "id": "GS", "name": "Gate Skirmishers (South)", "side": "defender", "role": "infantry", "hex": "H7", "strength": 10, "maxStrength": 10, "isCommander": false },
+    { "id": "GK", "name": "Gate Keep Garrison", "side": "defender", "role": "infantry", "hex": "I5", "strength": 10, "maxStrength": 10, "isCommander": false },
+    { "id": "BR", "name": "Gate Boar Riders", "side": "defender", "role": "heavy", "hex": "I6", "strength": 10, "maxStrength": 10, "isCommander": false },
+    { "id": "SC", "name": "Bastion Catapult", "side": "defender", "role": "battery", "hex": "J4", "strength": 9, "maxStrength": 10, "isCommander": false }
+  ]
+}

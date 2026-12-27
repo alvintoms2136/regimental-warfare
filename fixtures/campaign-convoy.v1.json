@@ -1,0 +1,29 @@
+{
+  "encounterId": "convoy-march",
+  "encounterVersion": "1.0.0",
+  "campaignId": "gorge-to-fords",
+  "campaignVersion": "1.0.0",
+  "supplyCartHeal": 2,
+  "eligibleEscortSlots": ["west-guard", "east-guard"],
+  "flanks": {
+    "north": { "unitId": "N1", "deployHex": "C3", "crossingHex": "F3" },
+    "south": { "unitId": "S1", "deployHex": "C7", "crossingHex": "F7" }
+  },
+  "decisions": [
+    {
+      "step": "opening_cart",
+      "stage": "opening",
+      "options": ["rescue_families", "keep_cart"]
+    },
+    {
+      "step": "muster_escort",
+      "stage": "muster",
+      "options": ["west-guard", "east-guard"]
+    },
+    {
+      "step": "crossing_flank",
+      "stage": "deployment",
+      "options": ["north", "south"]
+    }
+  ]
+}

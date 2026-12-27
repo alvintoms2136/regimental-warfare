@@ -1,0 +1,7 @@
+{
+  "red-gorge-redoubt": { "advance": 0.02, "commanderAdvance": 0.015, "cover": 0.025, "holdPost": 0.05, "guardObjective": 0.18, "avoidBattery": 0.12 },
+  "twin-fords": { "advance": 0, "commanderAdvance": 0.03, "cover": 0.01, "holdPost": 0.08, "guardObjective": 0.12, "avoidBattery": 0 },
+  "stone-gate": { "advance": 0.02, "commanderAdvance": 0.015, "cover": 0.025, "holdPost": 0.025, "guardObjective": 0.18, "avoidBattery": 0 },
+  "ashen-causeway": { "advance": 0.035, "commanderAdvance": 0.055, "cover": 0.02, "holdPost": 0.05, "guardObjective": 0.16, "avoidBattery": 0.08 },
+  "resonance-codex-v2": { "advance": 0.01, "commanderAdvance": 0.025, "cover": 0.015, "holdPost": 0.06, "guardObjective": 0.08, "avoidBattery": 0 }
+}

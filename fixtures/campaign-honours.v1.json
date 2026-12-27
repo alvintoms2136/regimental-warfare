@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0.0",
+  "honoursVersion": "1.0.0",
+  "campaignId": "gorge-to-fords",
+  "provisional": true,
+  "distinction": {
+    "id": "red-gorge-veteran",
+    "title": "Red Gorge Honours",
+    "shortLabel": "Honoured",
+    "cosmeticOnly": true,
+    "combatBonus": false,
+    "conditionText": "Survive Red Gorge after dealing at least 4 Strength damage or routing an enemy regiment.",
+    "minDamageDealt": 4,
+    "minEnemiesRouted": 1,
+    "requireBattle": "red_gorge",
+    "requireSurvived": true,
+    "allowReplacements": false
+  },
+  "chapter3Distinction": {
+    "id": "gate-keep-defender",
+    "title": "Gate Keep Honours",
+    "shortLabel": "Gate Defender",
+    "cosmeticOnly": true,
+    "combatBonus": false,
+    "conditionText": "Fight in and survive the 4-round Stone Gate counter-wave (Wave 2) victory.",
+    "requireBattle": "stone_gate_wave2",
+    "requireSurvived": true,
+    "allowReplacements": true
+  },
+  "chapter4Distinction": {
+    "id": "watch-citadel-victor",
+    "title": "Watch Citadel Honours",
+    "shortLabel": "Citadel Victor",
+    "cosmeticOnly": true,
+    "combatBonus": false,
+    "conditionText": "Survive the victorious assault on The Ashen Causeway (Watch Citadel) as a non-replacement company.",
+    "requireBattle": "ashen_causeway",
+    "requireSurvived": true,
+    "allowReplacements": false
+  }
+}

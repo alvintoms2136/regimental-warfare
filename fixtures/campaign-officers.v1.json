@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "1.0.0",
+  "officersVersion": "1.0.0",
+  "campaignId": "gorge-to-fords",
+  "provisional": true,
+  "startingOfficers": [
+    {
+      "officerId": "aldric-vance",
+      "regimentId": "west-guard",
+      "rank": "Captain",
+      "name": "Aldric Vance",
+      "displayName": "Capt. Aldric Vance",
+      "shortName": "Vance",
+      "roleNote": "Veteran west-parapet watch captain of the Red Gorge garrison.",
+      "portraitId": "officer-west-guard"
+    },
+    {
+      "officerId": "maren-holt",
+      "regimentId": "east-guard",
+      "rank": "Lieutenant",
+      "name": "Maren Holt",
+      "displayName": "Lt. Maren Holt",
+      "shortName": "Holt",
+      "roleNote": "Eastern bridge halberdier officer guarding the gorge approach.",
+      "portraitId": "officer-east-guard"
+    },
+    {
+      "officerId": "corin-bell",
+      "regimentId": "wand-battery",
+      "rank": "Arcanist-Sergeant",
+      "name": "Corin Bell",
+      "displayName": "Sgt. Corin Bell",
+      "shortName": "Bell",
+      "roleNote": "Artillery spotter and master of the Red Gorge Wand Battery.",
+      "portraitId": "officer-wand-battery"
+    },
+    {
+      "officerId": "tomas-reeve",
+      "regimentId": "relief-guard",
+      "rank": "Captain",
+      "name": "Tomas Reeve",
+      "displayName": "Capt. Tomas Reeve",
+      "shortName": "Reeve",
+      "roleNote": "Fresh centre-company captain arriving with the valley relief column.",
+      "portraitId": "officer-relief-guard"
+    },
+    {
+      "officerId": "elara-thorne",
+      "regimentId": "field-commander",
+      "rank": "Marshal",
+      "name": "Elara Thorne",
+      "displayName": "Marshal Elara Thorne",
+      "shortName": "Thorne",
+      "roleNote": "Field Commander leading the relief assault across Twin Fords.",
+      "portraitId": "officer-field-commander"
+    }
+  ],
+  "replacementOfficers": [
+    {
+      "officerId": "bram-mercer",
+      "regimentId": "west-guard-replacement",
+      "replacesRegimentId": "west-guard",
+      "rank": "Acting Corporal",
+      "name": "Bram Mercer",
+      "displayName": "Acting Cpl. Bram Mercer",
+      "shortName": "Mercer",
+      "roleNote": "Reserve replacement officer raised at muster after the West Guard fell.",
+      "portraitId": "replacement-guard"
+    },
+    {
+      "officerId": "talia-fen",
+      "regimentId": "east-guard-replacement",
+      "replacesRegimentId": "east-guard",
+      "rank": "Acting Sergeant",
+      "name": "Talia Fen",
+      "displayName": "Acting Sgt. Talia Fen",
+      "shortName": "Fen",
+      "roleNote": "Reserve replacement officer raised at muster after the East Guard fell.",
+      "portraitId": "replacement-guard"
+    },
+    {
+      "officerId": "orin-pike",
+      "regimentId": "wand-battery-replacement",
+      "replacesRegimentId": "wand-battery",
+      "rank": "Acting Gunner",
+      "name": "Orin Pike",
+      "displayName": "Acting Gnr. Orin Pike",
+      "shortName": "Pike",
+      "roleNote": "Reserve battery replacement raised at muster after the Wand Battery fell.",
+      "portraitId": "replacement-battery"
+    },
+    {
+      "officerId": "ren-halstead",
+      "regimentId": "relief-guard-replacement",
+      "replacesRegimentId": "relief-guard",
+      "rank": "Acting Corporal",
+      "name": "Ren Halstead",
+      "displayName": "Acting Cpl. Ren Halstead",
+      "shortName": "Halstead",
+      "roleNote": "Reserve replacement raised after the Relief Guard fell at Twin Fords.",
+      "portraitId": "replacement-guard"
+    },
+    {
+      "officerId": "dara-lind",
+      "regimentId": "field-commander-replacement",
+      "replacesRegimentId": "field-commander",
+      "rank": "Acting Captain",
+      "name": "Dara Lind",
+      "displayName": "Acting Capt. Dara Lind",
+      "shortName": "Lind",
+      "roleNote": "Field replacement stepping in to rally the column after the Marshal fell.",
+      "portraitId": "replacement-guard"
+    }
+  ]
+}

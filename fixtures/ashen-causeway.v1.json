@@ -1,0 +1,38 @@
+{
+  "scenarioId": "ashen-causeway",
+  "scenarioVersion": "1.0.0",
+  "name": "The Ashen Causeway",
+  "soloSide": "attacker",
+  "grid": {
+    "cols": 11,
+    "rows": 9,
+    "colLabels": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"],
+    "rowLabels": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "shiftedRows": [2, 4, 6, 8]
+  },
+  "rules": { "maxRounds": 8, "towerHex": "J5" },
+  "objective": "Watch Citadel",
+  "terrainOverrides": {
+    "B1": "ridge", "E1": "river", "H1": "ridge", "J1": "ridge",
+    "A2": "woods", "D2": "woods", "E2": "river", "G2": "woods", "K2": "ridge",
+    "B3": "woods", "E3": "bridge", "G3": "woods", "I3": "ridge",
+    "D4": "ridge", "E4": "river", "F4": "ridge", "H4": "woods", "K4": "ridge",
+    "E5": "bridge", "G5": "ridge", "J5": "tower",
+    "D6": "woods", "E6": "river", "F6": "woods", "H6": "ridge", "K6": "ridge",
+    "B7": "woods", "E7": "bridge", "G7": "woods", "I7": "ridge",
+    "A8": "woods", "C8": "ridge", "E8": "river", "H8": "woods",
+    "B9": "ridge", "E9": "river", "G9": "ridge", "J9": "ridge"
+  },
+  "units": [
+    { "id": "N1", "name": "Town Guard (North)", "side": "attacker", "role": "infantry", "hex": "C3", "strength": 10, "maxStrength": 10, "isCommander": false },
+    { "id": "C1", "name": "Town Guard (Center)", "side": "attacker", "role": "infantry", "hex": "C5", "strength": 10, "maxStrength": 10, "isCommander": false },
+    { "id": "S1", "name": "Town Guard (South)", "side": "attacker", "role": "infantry", "hex": "C7", "strength": 10, "maxStrength": 10, "isCommander": false },
+    { "id": "FC", "name": "Field Commander", "side": "attacker", "role": "heavy", "hex": "B5", "strength": 10, "maxStrength": 10, "isCommander": true },
+    { "id": "WB", "name": "Wand Battery", "side": "attacker", "role": "battery", "hex": "C4", "strength": 10, "maxStrength": 10, "isCommander": false },
+    { "id": "CN", "name": "Causeway Skirmishers (North)", "side": "defender", "role": "infantry", "hex": "G3", "strength": 10, "maxStrength": 10, "isCommander": false },
+    { "id": "CS", "name": "Causeway Skirmishers (South)", "side": "defender", "role": "infantry", "hex": "G7", "strength": 10, "maxStrength": 10, "isCommander": false },
+    { "id": "CG", "name": "Citadel Garrison", "side": "defender", "role": "infantry", "hex": "I5", "strength": 10, "maxStrength": 10, "isCommander": false },
+    { "id": "CR", "name": "Ash Boar Riders", "side": "defender", "role": "heavy", "hex": "H5", "strength": 9, "maxStrength": 10, "isCommander": false },
+    { "id": "CC", "name": "Citadel Catapult", "side": "defender", "role": "battery", "hex": "J4", "strength": 9, "maxStrength": 10, "isCommander": false }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "1.0.0",
+  "variantId": "resonance-codex-v2",
+  "variantVersion": "1.0.0",
+  "baseScenarioId": "twin-fords",
+  "baseScenarioVersion": "1.0.0",
+  "baseRulesVersion": "1.0.0",
+  "name": "Resonance Codex v2 — Twin Fords (Bridge Memory & Paladin Conductor)",
+  "status": "v2_optional_variant",
+  "provisional": true,
+  "rules": {
+    "startingQuartz": {
+      "attacker": 2,
+      "defender": 2
+    },
+    "scatterLossThreshold": 2,
+    "recoveryBlockedLossThreshold": 2,
+    "stationaryWaitSetsTuned": true,
+    "moveThenWaitIsOrdinaryOrder": true,
+    "endTurnPreservesReadiness": true,
+    "tunedMustSpendTuning": true,
+    "allowWardOverwrite": false,
+    "wardConsumedOnZeroLoss": true,
+    "wardConsumedOnRetaliation": true,
+    "wardExpiresAtStartOfCastingSideTurn": true,
+    "fractureRequiresStrictMitigationReduction": true,
+    "commanderAuraAppliesToFracture": true,
+    "roleWorkings": {
+      "infantry": {
+        "working": "shelter_chord",
+        "canTune": true,
+        "allowAfterMove": true,
+        "minRange": 0,
+        "maxRange": 1,
+        "targetSide": "friendly",
+        "wardStars": {
+          "tuned": 2,
+          "quartz": 1
+        }
+      },
+      "battery": {
+        "working": "fracture_note",
+        "canTune": true,
+        "allowAfterMove": false,
+        "minRange": 2,
+        "maxRange": 5,
+        "targetSide": "enemy",
+        "ignoredStars": {
+          "tuned": 2,
+          "quartz": 1
+        }
+      },
+      "heavy": {
+        "working": null,
+        "canTune": false
+      }
+    },
+    "bridgeMemory": {
+      "enabled": true,
+      "wardStars": 1,
+      "expiresAfterCasterTurns": 2,
+      "maxImprintsPerBridge": 1,
+      "requiresTuned": true
+    },
+    "paladinConductor": {
+      "enabled": true,
+      "hostUnitIds": ["FC"],
+      "passiveDefenseStars": 1,
+      "meterMax": 6,
+      "healAmount": 3,
+      "auraRadius": 2,
+      "auraDefenseStars": 1,
+      "allowAfterMove": true
+    },
+    "unitStrengthOverrides": {
+      "FC": 8,
+      "GN": 10,
+      "GS": 10,
+      "BR": 10,
+      "SC": 10
+    }
+  },
+  "referenceOracles": {
+    "paladinStackingPrecedence": [
+      {
+        "name": "ally_plain_shelter1_and_aura1_ordinary",
+        "terrain": "plain",
+        "shelterStars": 1,
+        "conductorAuraStars": 1,
+        "isConductorHost": false,
+        "ignoredStars": 0,
+        "expectedEffectiveStars": 1,
+        "expectedMitigationPct": 15
+      },
+      {
+        "name": "ally_woods_shelter1_and_aura1_tuned_fracture",
+        "terrain": "woods",
+        "shelterStars": 1,
+        "conductorAuraStars": 1,
+        "isConductorHost": false,
+        "ignoredStars": 2,
+        "expectedEffectiveStars": 1,
+        "expectedMitigationPct": 15
+      },
+      {
+        "name": "ally_plain_shelter2_and_aura1_tuned_fracture_falls_back_to_aura",
+        "terrain": "plain",
+        "shelterStars": 2,
+        "conductorAuraStars": 1,
+        "isConductorHost": false,
+        "ignoredStars": 2,
+        "expectedEffectiveStars": 1,
+        "expectedMitigationPct": 15
+      },
+      {
+        "name": "host_paladin_plain_passive_plus_shelter1",
+        "terrain": "plain",
+        "shelterStars": 1,
+        "conductorAuraStars": 0,
+        "isConductorHost": true,
+        "ignoredStars": 0,
+        "expectedEffectiveStars": 2,
+        "expectedMitigationPct": 50
+      }
+    ],
+    "balanceInvariants": {
+      "seeds": 200,
+      "attackerWinRate": [0.40, 0.60],
+      "minMatchShareWithShelter": 0.25,
+      "minMatchShareWithFracture": 0.25,
+      "minMatchShareWithConduct": 0.50,
+      "minMatchShareWithBridgeImprint": 0.15
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "campaignId": "gorge-to-fords",
+  "campaignVersion": "1.0.0",
+  "contentVersion": "2.0.0",
+  "source": { "id": "red-gorge-redoubt", "version": "1.0.0" },
+  "destination": { "id": "twin-fords", "version": "1.0.0" },
+  "recoveryFloor": 8,
+  "roleRecoveryFloor": { "battery": 9 },
+  "regiments": [
+    { "id": "west-guard", "from": "G1", "to": "N1" },
+    { "id": "east-guard", "from": "G2", "to": "S1" },
+    { "id": "wand-battery", "from": "WB", "to": "WB" },
+    { "id": "relief-guard", "from": null, "to": "C1" },
+    { "id": "field-commander", "from": null, "to": "FC" }
+  ]
+}

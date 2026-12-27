@@ -1,0 +1,37 @@
+{
+  "scenarioId": "twin-fords",
+  "scenarioVersion": "1.0.0",
+  "name": "Twin Fords",
+  "soloSide": "attacker",
+  "grid": {
+    "cols": 11,
+    "rows": 9,
+    "colLabels": ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K"],
+    "rowLabels": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "shiftedRows": [2, 4, 6, 8]
+  },
+  "rules": { "maxRounds": 8, "towerHex": "J5" },
+  "objective": "East Fort",
+  "terrainOverrides": {
+    "B1": "woods", "D1": "ridge", "F1": "river", "I1": "ridge", "J1": "ridge",
+    "A2": "woods", "D2": "woods", "F2": "river", "G2": "woods", "K2": "woods",
+    "F3": "bridge", "I3": "woods",
+    "B4": "woods", "F4": "river", "G4": "woods", "K4": "ridge",
+    "F5": "river", "H5": "ridge", "J5": "tower",
+    "A6": "woods", "E6": "woods", "F6": "river", "I6": "woods",
+    "F7": "bridge", "G7": "woods", "K7": "ridge",
+    "C8": "woods", "F8": "river", "H8": "woods", "J8": "woods",
+    "B9": "ridge", "C9": "ridge", "F9": "river", "G9": "woods", "K9": "woods"
+  },
+  "units": [
+    { "id": "N1", "name": "Town Guard (North)", "side": "attacker", "role": "infantry", "hex": "C3", "strength": 10, "maxStrength": 10, "isCommander": false },
+    { "id": "C1", "name": "Town Guard (Center)", "side": "attacker", "role": "infantry", "hex": "C5", "strength": 10, "maxStrength": 10, "isCommander": false },
+    { "id": "S1", "name": "Town Guard (South)", "side": "attacker", "role": "infantry", "hex": "C7", "strength": 10, "maxStrength": 10, "isCommander": false },
+    { "id": "FC", "name": "Field Commander", "side": "attacker", "role": "heavy", "hex": "B5", "strength": 10, "maxStrength": 10, "isCommander": true },
+    { "id": "WB", "name": "Wand Battery", "side": "attacker", "role": "battery", "hex": "D5", "strength": 10, "maxStrength": 10, "isCommander": false },
+    { "id": "GN", "name": "Goblin Skirmishers (North)", "side": "defender", "role": "infantry", "hex": "H3", "strength": 8, "maxStrength": 10, "isCommander": false },
+    { "id": "GS", "name": "Goblin Skirmishers (South)", "side": "defender", "role": "infantry", "hex": "H7", "strength": 8, "maxStrength": 10, "isCommander": false },
+    { "id": "BR", "name": "Boar Riders", "side": "defender", "role": "heavy", "hex": "I5", "strength": 8, "maxStrength": 10, "isCommander": false },
+    { "id": "SC", "name": "Siege Catapult", "side": "defender", "role": "battery", "hex": "I4", "strength": 8, "maxStrength": 10, "isCommander": false }
+  ]
+}

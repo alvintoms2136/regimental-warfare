@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0.0",
+  "routesVersion": "1.0.0",
+  "campaignId": "gorge-to-fords",
+  "destinationScenarioId": "stone-gate",
+  "destinationScenarioVersion": "1.0.0",
+  "provisional": true,
+  "supplyRules": {
+    "fortCapturedBonus": 1,
+    "preservedCartBonus": 2,
+    "minSupplies": 0,
+    "maxSupplies": 3
+  },
+  "campTimings": {
+    "rest": {
+      "id": "rest",
+      "title": "Make Camp & Tend the Wounded",
+      "supplyCost": 1,
+      "healPerCompany": 1,
+      "bonusRounds": 0,
+      "enemyBatteryPenalty": 0,
+      "summary": "Spend 1 supply to rest the column before climbing to the gate.",
+      "previewEffect": "Restores +1 Strength to every wounded company (capped at max Strength). Standard 7-round assault window."
+    },
+    "march_early": {
+      "id": "march_early",
+      "title": "Force-March Before Dawn",
+      "supplyCost": 0,
+      "healPerCompany": 0,
+      "bonusRounds": 1,
+      "enemyBatteryPenalty": 1,
+      "summary": "Push straight to The Stone Gate at dawn without spending supplies.",
+      "previewEffect": "Costs 0 supplies. Catches the bastion early (+1 round: 8 rounds total, enemy Bastion Catapult starts at −1 Strength). No company recovery."
+    }
+  },
+  "civilianSpecialist": {
+    "id": "timber_causeway",
+    "title": "Gorge Pioneers — South Sap & Staging Fascines",
+    "requiredFamiliesFate": "escaped_with_convoy",
+    "terrainChanges": {
+      "H6": "plain",
+      "D4": "woods",
+      "E5": "woods"
+    },
+    "summary": "Sappers from the rescued gorge families breach the southern bastion parapet at H6 and raise timber cover on staging hexes D4 and E5.",
+    "previewEffect": "Breaches southern bastion ridge H6 to plain (opening a direct heavy & infantry flank into the Gate Keep) and adds 1★ timber cover at D4 and E5. Costs 0 supplies."
+  },
+  "routes": [
+    {
+      "id": "highland_ridge",
+      "title": "Highland Ridge Pass",
+      "conditionId": "northern_overlook",
+      "supplyCost": 0,
+      "summary": "Climb the northern crags to seize ridge sightlines above the Gate Keep.",
+      "previewEffect": "Advances North Guard (D2 woods) and Wand Battery (D3 overlook); South Guard trails back at B8. Costs 0 supplies.",
+      "unitHexOverrides": {
+        "N1": "D2",
+        "WB": "D3",
+        "C1": "C4",
+        "FC": "B5",
+        "S1": "B8"
+      }
+    },
+    {
+      "id": "timber_hollow",
+      "title": "Timber Hollow Road",
+      "conditionId": "southern_vanguard",
+      "supplyCost": 0,
+      "summary": "Force-march the sheltered southern timber road to bring heavy armor straight onto the bastion flank.",
+      "previewEffect": "Shifts the battery south (C6) behind advancing South Guard (D7 woods) and Center Guard (D6), with Field Commander screened at B7 and North Guard at B3. Costs 0 supplies.",
+      "unitHexOverrides": {
+        "N1": "B3",
+        "WB": "C6",
+        "C1": "D6",
+        "FC": "B7",
+        "S1": "D7"
+      }
+    }
+  ]
+}

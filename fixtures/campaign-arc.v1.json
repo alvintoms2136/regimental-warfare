@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "1.0.0",
+  "arcVersion": "1.0.0",
+  "arcId": "gorge-to-gate-relief",
+  "title": "The Gorge-to-Gate Relief",
+  "provisional": true,
+  "narrativeReviewRequired": true,
+  "approvedSources": [
+    "DESIGN.md",
+    "DESIGN-RESONANCE.md",
+    "fixtures/red-gorge.v1.json",
+    "fixtures/twin-fords.v1.json",
+    "fixtures/resonance-variant.v1.json"
+  ],
+  "deferredCanonExcluded": [
+    "bridge_memory",
+    "paladin_conductor",
+    "edens_daughter_encounter"
+  ],
+  "chapters": [
+    {
+      "chapterNumber": 1,
+      "id": "chapter-1-red-gorge",
+      "scenarioId": "red-gorge-redoubt",
+      "title": "The Signal at Red Gorge",
+      "soloSide": "defender",
+      "provisionalTitle": true,
+      "advancesOnDefeat": true,
+      "keyDecisions": ["opening_cart"],
+      "exitTransitions": {
+        "victory": "chapter-2-twin-fords",
+        "defeat": "chapter-2-twin-fords"
+      }
+    },
+    {
+      "chapterNumber": 2,
+      "id": "chapter-2-twin-fords",
+      "scenarioId": "twin-fords",
+      "title": "The Crossing at Twin Fords",
+      "soloSide": "attacker",
+      "provisionalTitle": true,
+      "advancesOnDefeat": false,
+      "optionalContinuationOnDefeat": true,
+      "keyDecisions": ["muster_escort", "crossing_flank"],
+      "exitTransitions": {
+        "victory": "chapter-3-stone-gate",
+        "defeat_retreat": "ending",
+        "defeat_press_on": "chapter-3-stone-gate"
+      }
+    },
+    {
+      "chapterNumber": 3,
+      "id": "chapter-3-stone-gate",
+      "scenarioId": "stone-gate",
+      "title": "The Bastion at Stone Gate",
+      "soloSide": "attacker",
+      "provisionalTitle": true,
+      "advancesOnDefeat": false,
+      "keyDecisions": ["route_choice", "camp_timing", "civilian_specialist", "optional_resonance", "stand_or_withdraw", "reserve_relief"],
+      "exitTransitions": {
+        "wave1_defeat": "ending",
+        "wave1_victory_withdraw": "ending",
+        "wave2_held": "ending",
+        "wave2_overrun": "ending"
+      }
+    }
+  ],
+  "loreLedger": [
+    { "term": "The Red Gorge Redoubt", "category": "place", "status": "approved_source", "source": "DESIGN.md §1–2, fixtures/red-gorge.v1.json" },
+    { "term": "Signal Tower (D2) & Stone Bridge (D5)", "category": "place", "status": "approved_source", "source": "DESIGN.md §2" },
+    { "term": "Twin Fords & East Fort", "category": "place", "status": "approved_source", "source": "fixtures/twin-fords.v1.json" },
+    { "term": "Town Guard, Wand Battery, Field Commander, Goblin Skirmishers, Boar Riders, Siege Catapult", "category": "unit", "status": "approved_source", "source": "DESIGN.md §2, fixtures/red-gorge.v1.json, fixtures/twin-fords.v1.json" },
+    { "term": "Quartz (2/side per battle), Readiness (Neutral/Tuned/Scattered), Shelter Chord, Fracture Note", "category": "magic", "status": "approved_source", "source": "DESIGN-RESONANCE.md §1–4" },
+    { "term": "The Stone Gate, Gate Keep (J5), Highland Ridge Pass, Timber Hollow Road", "category": "place", "status": "provisional_pending_review", "source": "CARD-30 / CARD-31 provisional fixtures" },
+    { "term": "Capt. Aldric Vance, Lt. Maren Holt, Sgt. Corin Bell, Capt. Tomas Reeve, Marshal Elara Thorne & replacement officers", "category": "character", "status": "provisional_pending_review", "source": "fixtures/campaign-officers.v1.json (provisional: true)" },
+    { "term": "Gorge Pioneers (civilian sappers)", "category": "faction", "status": "provisional_pending_review", "source": "fixtures/campaign-routes.v1.json (CARD-33)" },
+    { "term": "Highland Reserve Guard (Sgt. Callum Vane), Bastion Reserve Battery (Gnr. Petra Shaw), Relief Warlord", "category": "unit", "status": "provisional_pending_review", "source": "fixtures/campaign-waves.v1.json (CARD-34/35)" },
+    { "term": "Natural resonance stonework at The Stone Gate (opt-in trial)", "category": "magic", "status": "provisional_pending_review", "source": "fixtures/stone-gate-resonance.v1.json (CARD-36)" },
+    { "term": "The Ashen Causeway, Watch Citadel (J5), Causeway Skirmishers, Ash Boar Riders, Citadel Garrison, Citadel Catapult", "category": "place", "status": "provisional_pending_review", "source": "fixtures/ashen-causeway.v1.json (CARD-47 / CARD-50)" }
+  ],
+  "endings": [
+    {
+      "id": "gate_bastion_held_convoy_saved",
+      "title": "Highland Triumph — The Stone Gate Holds",
+      "tone": "triumph",
+      "chapterEnded": 3,
+      "provisional": true,
+      "summary": "The column seized the Gate Keep, stood through the relief counter-wave, and brought the Twin Fords convoy safely behind highland walls."
+    },
+    {
+      "id": "gate_bastion_held_convoy_lost",
+      "title": "Pyrrhic Bastion — Stone Taken, Road Empty",
+      "tone": "mixed",
+      "chapterEnded": 3,
+      "provisional": true,
+      "summary": "Your regiments conquered The Stone Gate and broke the relief counter-attack, yet the banners fly over an empty road where the valley convoy fell."
+    },
+    {
+      "id": "gate_secured_withdrawn_convoy_saved",
+      "title": "Orderly Relief — Victory Preserved",
+      "tone": "victory",
+      "chapterEnded": 3,
+      "provisional": true,
+      "summary": "Having shattered the Gate Keep garrison and seen the convoy past Twin Fords, you withdrew in good order before the counter-wave could bleed your survivors."
+    },
+    {
+      "id": "gate_secured_withdrawn_convoy_lost",
+      "title": "Bitter Watch — Survivors Over the Pass",
+      "tone": "mixed",
+      "chapterEnded": 3,
+      "provisional": true,
+      "summary": "You took The Stone Gate and withdrew intact ahead of the relief column, preserving the regiments that remain after losing the convoy at Twin Fords."
+    },
+    {
+      "id": "gate_taken_wave2_overrun",
+      "title": "Shattered Hold — Overrun in the Counter-Wave",
+      "tone": "costly_defeat",
+      "chapterEnded": 3,
+      "provisional": true,
+      "summary": "The Gate Keep fell to your assault, but standing against the four-round relief counter-wave broke the weary garrison before the highland road could be sealed."
+    },
+    {
+      "id": "gate_assault_repulsed",
+      "title": "Turned Back at Stone Gate",
+      "tone": "defeat",
+      "chapterEnded": 3,
+      "provisional": true,
+      "summary": "The bastion garrison held the approaches to the Gate Keep, forcing the expedition back down the pass before the highland road could be opened."
+    },
+    {
+      "id": "fords_retreat_convoy_saved",
+      "title": "Sanctuary Beyond the Fords",
+      "tone": "mixed",
+      "chapterEnded": 2,
+      "provisional": true,
+      "summary": "Though the assault on the East Fort was turned back, the assigned escort brought the convoy clear of the valley crossings."
+    },
+    {
+      "id": "fords_retreat_convoy_lost",
+      "title": "Broken Column at Twin Fords",
+      "tone": "defeat",
+      "chapterEnded": 2,
+      "provisional": true,
+      "summary": "Repulsed before the East Fort with the escort broken on the crossings, the expedition scattered before reaching the highland pass."
+    }
+  ],
+  "chapter4Endings": [
+    {
+      "id": "citadel_taken_convoy_saved",
+      "title": "Citadel Triumph — The Watch Citadel Falls",
+      "tone": "triumph",
+      "chapterEnded": 4,
+      "provisional": true,
+      "summary": "Your veteran column crossed the three spans of The Ashen Causeway, took the Watch Citadel, and completed the four-chapter relief with the valley convoy safe behind the line."
+    },
+    {
+      "id": "citadel_taken_convoy_lost",
+      "title": "Ashen Banner — Citadel Won, Valley Empty",
+      "tone": "mixed",
+      "chapterEnded": 4,
+      "provisional": true,
+      "summary": "Your regiments stormed the Watch Citadel across the ash-choked spans, securing the upper road even as the memory of the lost Twin Fords convoy weighs over the victory."
+    },
+    {
+      "id": "causeway_repulsed",
+      "title": "Broken on the Ashen Spans",
+      "tone": "defeat",
+      "chapterEnded": 4,
+      "provisional": true,
+      "summary": "The Watch Citadel garrison held the three causeway bridges, turning back the weary expedition before the final highland fortress could fall."
+    }
+  ]
+}

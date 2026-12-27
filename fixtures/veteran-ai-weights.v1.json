@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "modelVersion": "1.1.0",
+  "trainedMatches": 10000,
+  "trainingSamples": 90980,
+  "featureNames": [
+    "strengthDiff",
+    "unitCountDiff",
+    "fcHealth",
+    "fcAuraTriangles",
+    "fcSafety",
+    "towerClockPressure",
+    "infantryTowerProximity",
+    "zocChokeControl",
+    "coverAndRidgeControl",
+    "resonanceValue"
+  ],
+  "bias": -0.0142,
+  "weights": [
+    1.2185,
+    0.6566,
+    0.1639,
+    -0.1756,
+    0.6409,
+    0.0263,
+    0.7199,
+    0.4159,
+    0.0902,
+    0.0579
+  ]
+}

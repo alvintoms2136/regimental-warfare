@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "variantId": "stone-gate-resonance-starter",
+  "variantVersion": "1.0.0",
+  "baseScenarioId": "stone-gate",
+  "baseScenarioVersion": "1.0.0",
+  "baseRulesVersion": "1.0.0",
+  "name": "The Stone Gate · Resonance Starter Trial",
+  "status": "campaign_phase5_experiment",
+  "provisional": true,
+  "quartzCarryover": false,
+  "loreSources": [
+    "DESIGN-RESONANCE.md",
+    "fixtures/resonance-variant.v1.json"
+  ],
+  "deferredLoreExcluded": [
+    "bridge_memory",
+    "paladin_conductor",
+    "edens_daughter_encounter"
+  ],
+  "provisionalStoryNote": "Provisional Phase 5 trial: highlands stonework carries faint natural resonance at The Stone Gate. Only approved starter workings (Shelter Chord, Fracture Note, Readiness, per-battle Quartz) are active; no Resonance canon is locked before CARD-37 narrative review.",
+  "rules": {
+    "startingQuartz": {
+      "attacker": 2,
+      "defender": 2
+    },
+    "scatterLossThreshold": 2,
+    "recoveryBlockedLossThreshold": 2,
+    "stationaryWaitSetsTuned": true,
+    "moveThenWaitIsOrdinaryOrder": true,
+    "endTurnPreservesReadiness": true,
+    "tunedMustSpendTuning": true,
+    "allowWardOverwrite": false,
+    "wardConsumedOnZeroLoss": true,
+    "wardConsumedOnRetaliation": true,
+    "wardExpiresAtStartOfCastingSideTurn": true,
+    "fractureRequiresStrictMitigationReduction": true,
+    "commanderAuraAppliesToFracture": true,
+    "roleWorkings": {
+      "infantry": {
+        "working": "shelter_chord",
+        "canTune": true,
+        "allowAfterMove": true,
+        "minRange": 0,
+        "maxRange": 1,
+        "targetSide": "friendly",
+        "wardStars": {
+          "tuned": 2,
+          "quartz": 1
+        }
+      },
+      "battery": {
+        "working": "fracture_note",
+        "canTune": true,
+        "allowAfterMove": false,
+        "minRange": 2,
+        "maxRange": 5,
+        "targetSide": "enemy",
+        "ignoredStars": {
+          "tuned": 2,
+          "quartz": 1
+        }
+      },
+      "heavy": {
+        "working": null,
+        "canTune": false
+      }
+    }
+  }
+}

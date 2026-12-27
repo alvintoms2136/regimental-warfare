@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "wavesVersion": "1.0.0",
+  "sourceScenarioId": "stone-gate",
+  "sourceScenarioVersion": "1.0.0",
+  "waveScenarioId": "stone-gate-counterwave",
+  "waveScenarioName": "The Stone Gate · Relief Counter-Wave",
+  "provisional": true,
+  "deadlineRounds": 4,
+  "standReward": {
+    "supplyBonus": 1,
+    "honourTag": "held_stone_gate_wave2",
+    "summary": "Hold the captured Gate Keep for 4 rounds (or break the Relief Warlord) to secure +1 reserve supply and the Gate Bastion commendation."
+  },
+  "withdrawSummary": "Withdraw cleanly with your earned Stone Gate victory intact. No extra casualties, no wave bonus.",
+  "defenderSlots": {
+    "N1": "I3",
+    "C1": "J5",
+    "S1": "I7",
+    "FC": "I5",
+    "WB": "J4"
+  },
+  "slotIdentities": {
+    "N1": "west-guard",
+    "C1": "relief-guard",
+    "S1": "east-guard",
+    "FC": "field-commander",
+    "WB": "wand-battery"
+  },
+  "reserveRelief": {
+    "maxSubstitutions": 1,
+    "reserves": [
+      {
+        "regimentId": "highland-reserve-guard",
+        "officerName": "Sgt. Callum Vane",
+        "name": "Highland Reserve Guard",
+        "role": "infantry",
+        "defaultStrength": 9,
+        "maxStrength": 10
+      },
+      {
+        "regimentId": "bastion-reserve-battery",
+        "officerName": "Gnr. Petra Shaw",
+        "name": "Bastion Reserve Battery",
+        "role": "battery",
+        "defaultStrength": 8,
+        "maxStrength": 10
+      }
+    ]
+  },
+  "incomingWaveAttackers": [
+    { "id": "WS1", "name": "Relief Skirmishers (North)", "side": "attacker", "role": "infantry", "hex": "E3", "strength": 8, "maxStrength": 10, "isCommander": false },
+    { "id": "WS2", "name": "Relief Skirmishers (South)", "side": "attacker", "role": "infantry", "hex": "E7", "strength": 8, "maxStrength": 10, "isCommander": false },
+    { "id": "WBR", "name": "Relief Boar Riders", "side": "attacker", "role": "heavy", "hex": "D5", "strength": 9, "maxStrength": 10, "isCommander": false },
+    { "id": "WFC", "name": "Relief Warlord", "side": "attacker", "role": "heavy", "hex": "C5", "strength": 9, "maxStrength": 10, "isCommander": true }
+  ]
+}

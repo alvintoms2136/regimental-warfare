@@ -1,0 +1,247 @@
+{
+  "schemaVersion": "1.0.0",
+  "puzzlesVersion": "1.0.0",
+  "puzzles": [
+    {
+      "id": "banner-aura-kill",
+      "number": 1,
+      "title": "Banner Aura Kill",
+      "subtitle": "Position your Commander before committing the decisive charge",
+      "mechanicTag": "Banner Aura (+1 hit)",
+      "baseScenario": "red_gorge",
+      "seed": 102,
+      "startingRound": 5,
+      "playerSide": "attacker",
+      "maxPlayerTurns": 1,
+      "units": [
+        { "id": "G1", "hex": "B4", "strength": 6, "maxStrength": 10, "acted": false },
+        { "id": "B1", "hex": "C4", "strength": 10, "maxStrength": 10, "acted": false },
+        { "id": "FC", "hex": "F7", "strength": 10, "maxStrength": 10, "acted": false }
+      ],
+      "briefing": "Final round at Red Gorge. Town Guard (West) clings to the B4 woods at 6 Strength, and your Field Commander cannot reach them directly across the river.",
+      "goalLabel": "Destroy Town Guard (West) on B4 in one turn.",
+      "hint": "Move Field Commander's Boar Riders across the bridge to a hex adjacent to Boar Riders (D4 or D5) and Wait first so Banner Aura adds +1 hit to B1's charge.",
+      "enemyScript": [],
+      "objective": {
+        "type": "destroy_target",
+        "targetUnitId": "G1"
+      }
+    },
+    {
+      "id": "fracture-the-tower-clock",
+      "number": 2,
+      "title": "Fracture the Tower Clock",
+      "subtitle": "Shatter layered Tower and Ward cover with a Tuned Battery",
+      "mechanicTag": "Tuned Fracture Note (−2★)",
+      "baseScenario": "red_gorge_resonance",
+      "seed": 202,
+      "startingRound": 5,
+      "playerSide": "defender",
+      "maxPlayerTurns": 1,
+      "quartz": { "attacker": 0, "defender": 0 },
+      "tower": { "remainingPoints": 4, "capturerUnitId": "S1" },
+      "units": [
+        {
+          "id": "S1",
+          "hex": "D2",
+          "strength": 4,
+          "maxStrength": 10,
+          "acted": false,
+          "readiness": "neutral",
+          "ward": { "stars": 1, "expiresOnSide": "attacker" }
+        },
+        {
+          "id": "WB",
+          "hex": "B3",
+          "strength": 10,
+          "maxStrength": 10,
+          "acted": false,
+          "readiness": "tuned",
+          "ward": null
+        },
+        {
+          "id": "G1",
+          "hex": "C3",
+          "strength": 3,
+          "maxStrength": 10,
+          "acted": true,
+          "readiness": "neutral",
+          "ward": null
+        }
+      ],
+      "briefing": "Warded Goblin Skirmishers hold the Signal Tower at 4 CP remaining (3★ Tower + 1★ Ward = 60% mitigation). Your infantry has already acted, and Wand Battery stands Tuned on B3.",
+      "goalLabel": "Destroy Goblin Skirmishers (Center) on D2 and reset the Signal Tower.",
+      "hint": "Select Wand Battery, click Goblin Skirmishers on D2, and cast Fracture Note instead of an ordinary Attack to ignore 2★ of cover.",
+      "enemyScript": [],
+      "objective": {
+        "type": "destroy_target",
+        "targetUnitId": "S1",
+        "requireTowerReset": true
+      }
+    },
+    {
+      "id": "paladins-last-stand",
+      "number": 3,
+      "title": "Paladin's Last Stand",
+      "subtitle": "Spend full Conductor pips to heal and shield a threatened flank",
+      "mechanicTag": "Paladin Conductor (6/6 pips)",
+      "baseScenario": "twin_fords_resonance_v2",
+      "seed": 301,
+      "startingRound": 7,
+      "playerSide": "attacker",
+      "maxPlayerTurns": 1,
+      "quartz": { "attacker": 0, "defender": 0 },
+      "units": [
+        {
+          "id": "FC",
+          "hex": "G5",
+          "strength": 5,
+          "maxStrength": 8,
+          "acted": false,
+          "readiness": null,
+          "ward": null,
+          "conductorPips": 6,
+          "conductorAura": null
+        },
+        {
+          "id": "N1",
+          "hex": "G3",
+          "strength": 4,
+          "maxStrength": 10,
+          "acted": true,
+          "readiness": "neutral",
+          "ward": null,
+          "conductorAura": null
+        },
+        {
+          "id": "SC",
+          "hex": "J4",
+          "strength": 10,
+          "maxStrength": 10,
+          "acted": false,
+          "readiness": "neutral",
+          "ward": null,
+          "conductorAura": null
+        },
+        {
+          "id": "BR",
+          "hex": "H3",
+          "strength": 8,
+          "maxStrength": 10,
+          "acted": false,
+          "readiness": null,
+          "ward": null,
+          "conductorAura": null
+        }
+      ],
+      "briefing": "Siege Catapult (J4) is zeroed on your wounded Paladin Field Commander (G5), while Boar Riders (H3) prepare to crush Town Guard (North) on G3. Your Conductor meter is fully charged at 6/6 pips.",
+      "goalLabel": "Conduct Resonance so both Field Commander and Town Guard (North) survive Defender's counter-assault.",
+      "hint": "Select Field Commander on G5 and click Conduct Resonance to restore +3 Strength and grant +1★ Conductor Aura to Town Guard (North) within 2 hexes.",
+      "enemyScript": [
+        { "type": "unit_action", "action": "attack", "unitId": "SC", "path": ["J4"], "targetUnitId": "FC" },
+        { "type": "unit_action", "action": "attack", "unitId": "BR", "path": ["H3"], "targetUnitId": "N1" }
+      ],
+      "objective": {
+        "type": "survive_enemy_turn",
+        "requiredSurvivors": ["FC", "N1"],
+        "requireEventTypes": ["unit_conducted"]
+      }
+    },
+    {
+      "id": "bridge-memory-crossing",
+      "number": 4,
+      "title": "Bridge Memory Crossing",
+      "subtitle": "Imprint a crossing ward before spearheading across the river under fire",
+      "mechanicTag": "Bridge Memory (+1★ Ward)",
+      "baseScenario": "twin_fords_resonance_v2",
+      "seed": 401,
+      "startingRound": 3,
+      "playerSide": "attacker",
+      "maxPlayerTurns": 1,
+      "quartz": { "attacker": 0, "defender": 0 },
+      "units": [
+        {
+          "id": "N1",
+          "hex": "E3",
+          "strength": 8,
+          "maxStrength": 10,
+          "acted": false,
+          "readiness": "tuned",
+          "ward": null,
+          "conductorAura": null
+        },
+        {
+          "id": "FC",
+          "hex": "C3",
+          "strength": 4,
+          "maxStrength": 8,
+          "acted": false,
+          "readiness": null,
+          "ward": null,
+          "conductorPips": 0,
+          "conductorAura": null
+        },
+        {
+          "id": "SC",
+          "hex": "J3",
+          "strength": 8,
+          "maxStrength": 10,
+          "acted": false,
+          "readiness": "neutral",
+          "ward": null,
+          "conductorAura": null
+        }
+      ],
+      "briefing": "Field Commander (C3, 4 Strength) must cross the North Bridge (F3) onto the eastern bank under Siege Catapult fire from J3. Town Guard (North) stands Tuned on E3.",
+      "goalLabel": "Imprint Bridge Memory on F3, cross with Field Commander to claim the ward, and survive Defender's barrage.",
+      "hint": "First move Town Guard (North) from E3 onto F3 and click Imprint Bridge Memory. Then move Field Commander across F3 to G3 or H3 to claim the +1★ Ward before Siege Catapult fires.",
+      "enemyScript": [
+        { "type": "unit_action", "action": "attack", "unitId": "SC", "path": ["J3"], "targetUnitId": "FC" }
+      ],
+      "objective": {
+        "type": "survive_enemy_turn",
+        "requiredSurvivors": ["FC", "N1"],
+        "requireEventTypes": ["bridge_imprinted", "bridge_imprint_triggered"],
+        "requireUnitOnEastOfRiver": ["FC"]
+      }
+    }
+  ],
+  "referenceOracles": {
+    "banner-aura-kill": {
+      "winningCommands": [
+        { "type": "unit_action", "action": "wait", "unitId": "FC", "path": ["F7", "E7", "D6", "D5", "D4"] },
+        { "type": "unit_action", "action": "attack", "unitId": "B1", "path": ["C4"], "targetUnitId": "G1" }
+      ],
+      "failingCommands": [
+        { "type": "unit_action", "action": "attack", "unitId": "B1", "path": ["C4"], "targetUnitId": "G1" },
+        { "type": "unit_action", "action": "wait", "unitId": "FC", "path": ["F7", "E7", "D6", "D5", "D4"] }
+      ]
+    },
+    "fracture-the-tower-clock": {
+      "winningCommands": [
+        { "type": "unit_action", "action": "fracture", "unitId": "WB", "path": ["B3"], "targetUnitId": "S1" }
+      ],
+      "failingCommands": [
+        { "type": "unit_action", "action": "attack", "unitId": "WB", "path": ["B3"], "targetUnitId": "S1" }
+      ]
+    },
+    "paladins-last-stand": {
+      "winningCommands": [
+        { "type": "unit_action", "action": "conduct", "unitId": "FC", "path": ["G5"] }
+      ],
+      "failingCommands": [
+        { "type": "unit_action", "action": "wait", "unitId": "FC", "path": ["G5"] }
+      ]
+    },
+    "bridge-memory-crossing": {
+      "winningCommands": [
+        { "type": "unit_action", "action": "imprint_bridge", "unitId": "N1", "path": ["E3", "F3"] },
+        { "type": "unit_action", "action": "wait", "unitId": "FC", "path": ["C3", "D3", "E3", "F3", "G3"] }
+      ],
+      "failingCommands": [
+        { "type": "unit_action", "action": "wait", "unitId": "FC", "path": ["C3", "D3", "E3", "F3", "G3"] },
+        { "type": "unit_action", "action": "wait", "unitId": "N1", "path": ["E3"] }
+      ]
+    }
+  }
+}

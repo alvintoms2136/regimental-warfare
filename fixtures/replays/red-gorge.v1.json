@@ -1,0 +1,77 @@
+[
+  {
+    "outcome": "tower_captured",
+    "seed": 1337,
+    "stateSha256": "2af5e6ea98e2007b54b6393f3a64f5c6140ea725b73573c84777acfb1755b0e1",
+    "eventsSha256": "d583e5d6743e1c62f42056c96b9188ff32437cda90517503ef9d447da5912fa8",
+    "commands": [
+      {"type":"unit_action","action":"wait","unitId":"S1","path":["D7","D6","D5"]},
+      {"type":"end_turn"},
+      {"type":"unit_action","action":"wait","unitId":"G1","path":["C4","C3","B3","A3"]},
+      {"type":"unit_action","action":"wait","unitId":"G2","path":["E3","F3","G3"]},
+      {"type":"end_turn"},
+      {"type":"unit_action","action":"capture","unitId":"S1","path":["D5","D4","D3","D2"]},
+      {"type":"end_turn"},
+      {"type":"end_turn"},
+      {"type":"unit_action","action":"capture","unitId":"S1","path":["D2"]},
+      {"type":"end_turn"},
+      {"type":"end_turn"},
+      {"type":"unit_action","action":"capture","unitId":"S1","path":["D2"]}
+    ]
+  },
+  {
+    "outcome": "hold_signal",
+    "seed": 1337,
+    "stateSha256": "d6340bce95bce6acdd401a163483eba5503c39921d34b0a38a18f072fdcdea76",
+    "eventsSha256": "a2d695c9f3d2f4b14f11a8135fbab9014f43eca78c38fff3dfdde79e5883fbdb",
+    "commands": [
+      {"type":"end_turn"},
+      {"type":"end_turn"},
+      {"type":"end_turn"},
+      {"type":"end_turn"},
+      {"type":"end_turn"},
+      {"type":"end_turn"},
+      {"type":"end_turn"},
+      {"type":"end_turn"},
+      {"type":"end_turn"},
+      {"type":"end_turn"}
+    ]
+  },
+  {
+    "outcome": "commander_broken",
+    "seed": 3,
+    "stateSha256": "a5a126b64d507cd2180212b708b6e7cb7b36e4f0ae81a96e9a7a677fdc780bab",
+    "eventsSha256": "31b1a31f169a03b619749d386843529764dea98ab544af4f33db4e8f52b94a3b",
+    "commands": [
+      {"type":"unit_action","action":"attack","unitId":"FC","path":["F7","E7","D6","D5"],"targetUnitId":"G1"},
+      {"type":"end_turn"},
+      {"type":"unit_action","action":"attack","unitId":"WB","path":["B3"],"targetUnitId":"FC"},
+      {"type":"unit_action","action":"attack","unitId":"G1","path":["C4"],"targetUnitId":"FC"},
+      {"type":"unit_action","action":"attack","unitId":"G2","path":["E3","D4"],"targetUnitId":"FC"}
+    ]
+  },
+  {
+    "outcome": "defenders_routed",
+    "seed": 1,
+    "stateSha256": "a4325f4dd5eaea4a3db9d3cb122635dd9f487ee323f15664c801e854aba4e462",
+    "eventsSha256": "be2f9805c26699457851ceff5d4b30ce1de063c1d871b0e0f4ef8c1647444d40",
+    "commands": [
+      {"type":"unit_action","action":"attack","unitId":"SC","path":["D9"],"targetUnitId":"G1"},
+      {"type":"unit_action","action":"attack","unitId":"B1","path":["C7","C6","D5"],"targetUnitId":"G1"},
+      {"type":"unit_action","action":"wait","unitId":"FC","path":["F7","E7","D6"]},
+      {"type":"unit_action","action":"wait","unitId":"S1","path":["D7","C6"]},
+      {"type":"unit_action","action":"wait","unitId":"S2","path":["E7"]},
+      {"type":"end_turn"},
+      {"type":"end_turn"},
+      {"type":"unit_action","action":"attack","unitId":"SC","path":["D9"],"targetUnitId":"G1"},
+      {"type":"unit_action","action":"attack","unitId":"B1","path":["D5","C4","D3"],"targetUnitId":"G2"},
+      {"type":"unit_action","action":"attack","unitId":"FC","path":["D6","D5","C4","C3"],"targetUnitId":"WB"},
+      {"type":"unit_action","action":"attack","unitId":"S1","path":["C6","D5","D4"],"targetUnitId":"G2"},
+      {"type":"unit_action","action":"wait","unitId":"S2","path":["E7","D6","C6"]},
+      {"type":"end_turn"},
+      {"type":"end_turn"},
+      {"type":"unit_action","action":"wait","unitId":"SC","path":["D9","C8","C7"]},
+      {"type":"unit_action","action":"attack","unitId":"B1","path":["D3","C2","C1","B1","A2"],"targetUnitId":"WB"}
+    ]
+  }
+]

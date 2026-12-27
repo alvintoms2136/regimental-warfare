@@ -1,0 +1,284 @@
+{
+  "schemaVersion": "1.0.0",
+  "scenarioId": "red-gorge-redoubt",
+  "scenarioVersion": "1.0.0",
+  "rulesVersion": "1.0.0",
+  "name": "The Red Gorge Redoubt",
+  "soloSide": "defender",
+  "grid": {
+    "topology": "pointy-top-odd-r",
+    "cols": 7,
+    "rows": 9,
+    "shiftedRows": [2, 4, 6, 8],
+    "colLabels": ["A", "B", "C", "D", "E", "F", "G"],
+    "rowLabels": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "hexScaleFeet": 50
+  },
+  "rules": {
+    "maxRounds": 5,
+    "firstSide": "attacker",
+    "towerHex": "D2",
+    "towerMaxCapturePoints": 20,
+    "commanderAura": {
+      "enabled": true,
+      "type": "adjacent_friendly_bonus_hit",
+      "bonusHits": 1,
+      "appliesToSelf": false
+    },
+    "combat": {
+      "dieSides": 6,
+      "hitThreshold": 4,
+      "terrainStarMitigationPct": 15,
+      "armorMitigationPct": 10,
+      "maxMitigationPct": 70,
+      "matchupTwice": {
+        "heavy_vs_infantry": 3,
+        "battery_vs_heavy": 3,
+        "infantry_vs_heavy": 1,
+        "default": 2
+      }
+    },
+    "movement": {
+      "friendlyPassThrough": true,
+      "enemyBlocksPassage": true,
+      "occupiedBlocksStopping": true,
+      "zoneOfControlStopsOnEnter": true,
+      "batteryMovePreventsAttack": true
+    }
+  },
+  "terrainTypes": {
+    "plain": {
+      "label": "Plain",
+      "defenseStars": 0,
+      "moveCost": { "infantry": 1, "heavy": 1, "battery": 1 }
+    },
+    "bridge": {
+      "label": "Bridge",
+      "defenseStars": 0,
+      "moveCost": { "infantry": 1, "heavy": 1, "battery": 1 }
+    },
+    "woods": {
+      "label": "Woods",
+      "defenseStars": 2,
+      "moveCost": { "infantry": 2, "heavy": 3, "battery": 2 }
+    },
+    "ridge": {
+      "label": "Ridge",
+      "defenseStars": 3,
+      "moveCost": { "infantry": 2, "heavy": null, "battery": 2 }
+    },
+    "tower": {
+      "label": "Signal Tower",
+      "defenseStars": 3,
+      "moveCost": { "infantry": 1, "heavy": 1, "battery": 1 }
+    },
+    "river": {
+      "label": "River",
+      "defenseStars": 0,
+      "moveCost": { "infantry": null, "heavy": null, "battery": null }
+    }
+  },
+  "roles": {
+    "infantry": {
+      "label": "Infantry",
+      "move": 3,
+      "minRange": 1,
+      "maxRange": 1,
+      "armor": 0,
+      "canCapture": true,
+      "canRetaliate": true,
+      "isIndirect": false
+    },
+    "heavy": {
+      "label": "Heavy Armor",
+      "move": 5,
+      "minRange": 1,
+      "maxRange": 1,
+      "armor": 2,
+      "canCapture": false,
+      "canRetaliate": true,
+      "isIndirect": false
+    },
+    "battery": {
+      "label": "Battery",
+      "move": 2,
+      "minRange": 2,
+      "maxRange": 5,
+      "armor": 0,
+      "canCapture": false,
+      "canRetaliate": false,
+      "isIndirect": true
+    }
+  },
+  "defaultTerrain": "plain",
+  "terrainOverrides": {
+    "B2": "ridge",
+    "D2": "tower",
+    "F2": "ridge",
+    "B4": "woods",
+    "C4": "woods",
+    "E4": "woods",
+    "F4": "woods",
+    "A5": "river",
+    "B5": "river",
+    "C5": "river",
+    "D5": "bridge",
+    "E5": "river",
+    "F5": "river",
+    "G5": "river",
+    "B6": "woods",
+    "E6": "woods",
+    "F6": "woods"
+  },
+  "units": [
+    {
+      "id": "WB",
+      "name": "Wand Battery",
+      "side": "defender",
+      "role": "battery",
+      "hex": "B3",
+      "strength": 10,
+      "maxStrength": 10,
+      "isCommander": false
+    },
+    {
+      "id": "G1",
+      "name": "Town Guard (West)",
+      "side": "defender",
+      "role": "infantry",
+      "hex": "C4",
+      "strength": 10,
+      "maxStrength": 10,
+      "isCommander": false
+    },
+    {
+      "id": "G2",
+      "name": "Town Guard (East)",
+      "side": "defender",
+      "role": "infantry",
+      "hex": "E3",
+      "strength": 10,
+      "maxStrength": 10,
+      "isCommander": false
+    },
+    {
+      "id": "B1",
+      "name": "Boar Riders",
+      "side": "attacker",
+      "role": "heavy",
+      "hex": "C7",
+      "strength": 10,
+      "maxStrength": 10,
+      "isCommander": false
+    },
+    {
+      "id": "FC",
+      "name": "Field Commander's Boar Riders",
+      "side": "attacker",
+      "role": "heavy",
+      "hex": "F7",
+      "strength": 10,
+      "maxStrength": 10,
+      "isCommander": true
+    },
+    {
+      "id": "SC",
+      "name": "Siege Catapult",
+      "side": "attacker",
+      "role": "battery",
+      "hex": "D9",
+      "strength": 8,
+      "maxStrength": 10,
+      "isCommander": false
+    },
+    {
+      "id": "S1",
+      "name": "Goblin Skirmishers (Center)",
+      "side": "attacker",
+      "role": "infantry",
+      "hex": "D7",
+      "strength": 8,
+      "maxStrength": 10,
+      "isCommander": false
+    },
+    {
+      "id": "S2",
+      "name": "Goblin Skirmishers (East)",
+      "side": "attacker",
+      "role": "infantry",
+      "hex": "E7",
+      "strength": 8,
+      "maxStrength": 10,
+      "isCommander": false
+    }
+  ],
+  "referenceOracles": {
+    "fixedDiceCombat": [
+      {
+        "name": "heavy_vs_infantry_in_woods_5_and_0",
+        "attackerRole": "heavy",
+        "attackerStrength": 10,
+        "attackerHits": 5,
+        "attackerBonusHits": 0,
+        "defenderRole": "infantry",
+        "defenderStrength": 8,
+        "defenderTerrain": "woods",
+        "expectedDefenderLoss": 5,
+        "expectedDefenderRemaining": 3,
+        "retaliationHits": 2,
+        "attackerTerrain": "plain",
+        "expectedAttackerLoss": 0
+      },
+      {
+        "name": "heavy_with_fc_aura_vs_infantry_in_woods",
+        "attackerRole": "heavy",
+        "attackerStrength": 10,
+        "attackerHits": 5,
+        "attackerBonusHits": 1,
+        "defenderRole": "infantry",
+        "defenderStrength": 8,
+        "defenderTerrain": "woods",
+        "expectedDefenderLoss": 6
+      },
+      {
+        "name": "infantry_retaliation_3_hits_chips_heavy",
+        "attackerRole": "infantry",
+        "attackerStrength": 3,
+        "attackerHits": 3,
+        "attackerBonusHits": 0,
+        "defenderRole": "heavy",
+        "defenderStrength": 10,
+        "defenderTerrain": "plain",
+        "expectedDefenderLoss": 1
+      },
+      {
+        "name": "battery_vs_heavy_on_plain_and_woods",
+        "plain": { "hits": 5, "expectedLoss": 6 },
+        "woods": { "hits": 5, "expectedLoss": 3 }
+      }
+    ],
+    "exactForecasts": [
+      {
+        "name": "half_strength_infantry_vs_tower",
+        "attackerRole": "infantry",
+        "attackerStrength": 5,
+        "defenderRole": "infantry",
+        "defenderStrength": 8,
+        "defenderTerrain": "tower",
+        "bonusHits": 0,
+        "expectedEv": 1.0,
+        "expectedMin": 0,
+        "expectedMax": 2,
+        "expectedChanceToDamage": 0.8125,
+        "expectedKillChance": 0.0
+      }
+    ],
+    "balanceInvariants": {
+      "seeds": 200,
+      "standardVsStandardAttackerWinRate": [0.35, 0.58],
+      "hideFcWinRateDropMin": 0.15,
+      "turn1TowerCaptureAllowed": false,
+      "turn1WbHitAllowed": false
+    }
+  }
+}
